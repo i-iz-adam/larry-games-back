@@ -1,0 +1,48 @@
+{
+  "name": "larry-games",
+  "version": "5.0.0",
+  "description": "Larry Games bot for Discord",
+  "main": "index.js",
+  "baseUrl": "./",
+  "nodeVersion": "24.7.0",
+  "scripts": {
+    "start": "node --trace-warnings --max-old-space-size=4096 .",
+    "test:prod": "DEVTEST=1 && node --trace-warnings .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "author": "re.mark.able",
+  "license": "MIT",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.0",
+    "chart.js": "^4.5.1",
+    "chartjs-plugin-trendline": "^3.2.4",
+    "dayjs": "^1.11.21",
+    "dictionary-en": "^4.0.0",
+    "discord.js": "^14.26.4",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.4",
+    "node-cron": "^4.2.1",
+    "node-wordnet": "^0.1.12",
+    "nspell": "^2.1.5",
+    "pino": "^10.3.1",
+    "pokersolver": "^2.1.4",
+    "sequelize": "^6.37.8",
+    "undici": "^8.3.0",
+    "wndb-with-exceptions": "^3.0.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.4.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "pino-pretty": "^13.1.3",
+    "sqlite3": "^6.0.1"
+  },
+  "workspaces": [
+    "inc",
+    "commands",
+    "events",
+    "data"
+  ]
+}

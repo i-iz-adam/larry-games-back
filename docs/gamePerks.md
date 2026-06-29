@@ -1,0 +1,8 @@
+- codebreaker, say 1 item from code
+- dare, 1 chance to “ignore skull”
+- attack, 1 extra life
+- adventurers, no click to stay/leave
+- ww wildcard first round?
+- whodunnit, extra private clue
+- infinity, counting save yourself
+- infinity, gimme

@@ -1,0 +1,50 @@
+[
+  {
+    "key": "code_hint",
+    "game": "codebreaker",
+    "description": "Code hint",
+    "active": true
+  },
+  {
+    "key": "dice_ignore_skull",
+    "game": "dice",
+    "description": "Ignore skull",
+    "active": true
+  },
+  {
+    "key": "attack_extra_life",
+    "game": "attack",
+    "description": "1 extra life",
+    "active": true
+  },
+  {
+    "key": "adventurers_auto_stay",
+    "game": "adventurers",
+    "description": "Auto stay",
+    "active": true
+  },
+  {
+    "key": "ww_wildcard",
+    "game": "ww",
+    "description": "Wildcard first round",
+    "active": true
+  },
+  {
+    "key": "whodunnit_clue",
+    "game": "whodunnit",
+    "description": "Extra private clue",
+    "active": false
+  },
+  {
+    "key": "infinity_gimme",
+    "game": "infinity",
+    "description": "Gimme",
+    "active": false
+  },
+  {
+    "key": "infinity_save",
+    "game": "infinity",
+    "description": "Save yourself",
+    "active": false
+  }
+]

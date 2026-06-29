@@ -1,0 +1,2788 @@
+[
+  {
+    "action": "~~{v}~~ ate a suspiciously heart-shaped chocolate",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍫"
+  },
+  {
+    "action": "~~{v}~~ was buried under an avalanche of love letters",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💌"
+  },
+  {
+    "action": "~~{v}~~ was struck by a poorly aimed Cupid’s arrow",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🏹"
+  },
+  {
+    "action": "~~{v}~~ got lost in a maze of giant roses",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌹"
+  },
+  {
+    "action": "~~{v}~~ fell into a fountain filled with enchanted love potion",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💖"
+  },
+  {
+    "action": "~~{v}~~ got swept away by a runaway Valentine’s Day parade float",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎈"
+  },
+  {
+    "action": "~~{v}~~ was trampled during a chaotic bouquet toss",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💐"
+  },
+  {
+    "action": "~~{v}~~ opened a card that released a fatal burst of glitter",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "✨"
+  },
+  {
+    "action": "~~{v}~~ choked on an oversized candy heart",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💝"
+  },
+  {
+    "action": "~~{v}~~ inhaled too much experimental love perfume",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌸"
+  },
+  {
+    "action": "~~{v}~~ slipped on a trail of spilled strawberry syrup",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍓"
+  },
+  {
+    "action": "~~{v}~~ got locked inside a giant heart-shaped piñata",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❤️"
+  },
+  {
+    "action": "~~{v}~~ was overwhelmed by a swarm of aggressive doves",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🕊️"
+  },
+  {
+    "action": "~~{v}~~ fell off a rooftop while setting up a grand romantic gesture",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌙"
+  },
+  {
+    "action": "~~{v}~~ opened a love letter sprinkled with mysterious powder",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💌"
+  },
+  {
+    "action": "~~{v}~~ was buried under a collapsing tower of roses",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌹"
+  },
+  {
+    "action": "~~{v}~~ got tangled in an avalanche of decorative flower vines",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌸"
+  },
+  {
+    "action": "~~{v}~~ was struck by a runaway bouquet launched from across the room",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💐"
+  },
+  {
+    "action": "~~{v}~~ was crushed by an absurdly large teddy bear",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧸"
+  },
+  {
+    "action": "~~{v}~~ tried on a cursed diamond ring",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💍"
+  },
+  {
+    "action": "{v} exchanges handmade Valentine cards",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💌"
+  },
+  {
+    "action": "{v} shares a box of chocolates",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍫"
+  },
+  {
+    "action": "{v} goes on a candlelit dinner date",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🕯️"
+  },
+  {
+    "action": "{v} decorates heart-shaped cookies",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍪"
+  },
+  {
+    "action": "{v} watchs a romantic movie together",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎬"
+  },
+  {
+    "action": "{v} stargazes while talking about love",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌙"
+  },
+  {
+    "action": "{v} plans a dreamy future together",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "✨"
+  },
+  {
+    "action": "{v} writes a sweet love note",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📝"
+  },
+  {
+    "action": "{v} builds a blanket fort for a cozy date",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🛋️"
+  },
+  {
+    "action": "{v} surprises each other with thoughtful gifts",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎁"
+  },
+  {
+    "action": "{v} shares a giant strawberry dessert",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍓"
+  },
+  {
+    "action": "{v} makes heart-shaped pancakes together",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🥞"
+  },
+  {
+    "action": "{v} visits a flower market and picks favorites",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌷"
+  },
+  {
+    "action": "{v} paints little hearts on each other’s hands",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎨"
+  },
+  {
+    "action": "{v} attempts to cook a romantic dinner and set off the smoke alarm",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔥"
+  },
+  {
+    "action": "{v} slowdances in the kitchen",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎵"
+  },
+  {
+    "action": "{v} recreates their first date",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💖"
+  },
+  {
+    "action": "{v} aggressively debates which rom-com to watch for two hours",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📺"
+  },
+  {
+    "action": "{v} buys discount Valentine candy on February 15th like champions",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍬"
+  },
+  {
+    "action": "{k} drops an oversized heart decoration on ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❤️"
+  },
+  {
+    "action": "{k} shoves ~~{v}~~ into a vat of experimental love potion",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💖"
+  },
+  {
+    "action": "{k} startles ~~{v}~~ off a romantic balcony",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌹"
+  },
+  {
+    "action": "{k} fires a misfired Cupid arrow at ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🏹"
+  },
+  {
+    "action": "{k} replaces ~~{v}~~’s chocolate with a cursed truffle",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍫"
+  },
+  {
+    "action": "{k} sends a swarm of aggressive love doves after ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🕊️"
+  },
+  {
+    "action": "{k} rigs a Valentine piñata that crushes ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎊"
+  },
+  {
+    "action": "{k} pushes ~~{v}~~ into a fountain filled with strange pink liquid",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⛲"
+  },
+  {
+    "action": "{k} hurls a solid chocolate heart at ~~{v}~~’s head",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍫"
+  },
+  {
+    "action": "{k} ties too many heart-shaped balloons to ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎈"
+  },
+  {
+    "action": "{k} sabotages ~~{v}~~’s candlelit dinner setup",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🕯️"
+  },
+  {
+    "action": "{k} knocks over a towering stack of Valentine gift boxes onto ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎁"
+  },
+  {
+    "action": "{k} traps ~~{v}~~ inside a giant teddy bear costume",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧸"
+  },
+  {
+    "action": "{k} swaps ~~{v}~~’s perfume with a toxic love scent",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌸"
+  },
+  {
+    "action": "{k} challenges ~~{v}~~ to a duel with decorative fencing swords",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💘"
+  },
+  {
+    "action": "{k} tricks ~~{v}~~ into opening a glitter bomb that never stops",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "✨"
+  },
+  {
+    "action": "{k} lures ~~{v}~~ under a collapsing arch of roses",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌹"
+  },
+  {
+    "action": "{k} replaces ~~{v}~~’s ring with a cursed enchanted jewel",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💍"
+  },
+  {
+    "action": "{k} drops a massive disco ball during the Valentine dance, right onto ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🪩"
+  },
+  {
+    "action": "{k} pelts ~~{v}~~ with rock-hard stale Valentine candy hearts",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍬"
+  },
+  {
+    "action": "{k} sets a romantic trap involving way too many scented candles",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🕯️"
+  },
+  {
+    "action": "{k} sends a runaway dessert cart straight into ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍰"
+  },
+  {
+    "action": "{k} challenges ~~{v}~~ to a dramatic slow-motion rose duel… {k} wins",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌹"
+  },
+  {
+    "action": "{k} unleashes an over-the-top confetti cannon that knocks out ~~{v}~~",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎊"
+  },
+  {
+    "action": "~~{v}~~ shared a giant box of extremely cursed chocolates",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍫"
+  },
+  {
+    "action": "~~{v}~~ got tangled in a runaway cluster of heart-shaped balloons",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎈"
+  },
+  {
+    "action": "~~{v}~~ stood under a decorative arch of roses that dramatically collapsed",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌹"
+  },
+  {
+    "action": "~~{v}~~ joined a group hug that turned out to be a crushingly bad idea",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤗"
+  },
+  {
+    "action": "~~{v}~~ were caught in a catastrophic love potion explosion",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💖"
+  },
+  {
+    "action": "~~{v}~~ tried to ride a Valentine parade float that lost control",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎊"
+  },
+  {
+    "action": "~~{v}~~ sampled a suspicious fondue fountain at the romance festival",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🫕"
+  },
+  {
+    "action": "~~{v}~~ were overwhelmed by an avalanche of giant teddy bears",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧸"
+  },
+  {
+    "action": "~~{v}~~ got trapped inside an enormous heart-shaped bounce house",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❤️"
+  },
+  {
+    "action": "~~{v}~~ were hit by a runaway dessert cart during date night",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍰"
+  },
+  {
+    "action": "~~{v}~~ followed a trail of rose petals straight into a ridiculous trap",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌸"
+  },
+  {
+    "action": "~~{v}~~ got caught in a malfunctioning fireworks display shaped like hearts",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎆"
+  },
+  {
+    "action": "~~{v}~~ all tried to catch the same bouquet at once… disastrously",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💐"
+  },
+  {
+    "action": "~~{v}~~ crowded onto a heart-shaped swan boat that definitely had a weight limit",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🦢"
+  },
+  {
+    "action": "~~{v}~~ took part in a slow-dance floor that suddenly collapsed",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🪩"
+  },
+  {
+    "action": "~~{v}~~ were knocked out by an overpowered confetti cannon",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎉"
+  },
+  {
+    "action": "~~{v}~~ got stuck in a runaway tunnel of automatic hugging machines",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤖"
+  },
+  {
+    "action": "{v} take cute photos together",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📸"
+  },
+  {
+    "action": "~~{v}~~ rushed the stage for a romantic serenade and caused total collapse",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎤"
+  },
+  {
+    "action": "{v} take a romantic evening walk",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🚶‍♀️"
+  },
+  {
+    "action": "~~{v}~~ dove into a giant chocolate fountain with very poor judgment",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍫"
+  },
+  {
+    "action": "{v} have a cheesy rom-com marathon",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎬"
+  },
+  {
+    "action": "{v} exchange wildly over-the-top Valentine gifts",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎁"
+  },
+  {
+    "action": "{v} attempt to bake heart-shaped cookies and make a huge mess",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍪"
+  },
+  {
+    "action": "{v} decorate everything with an unreasonable amount of pink",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎀"
+  },
+  {
+    "action": "{v} try to write poetry and roast each other instead",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📝"
+  },
+  {
+    "action": "{v} build a blanket fort for a group movie night",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🛋️"
+  },
+  {
+    "action": "{v} take turns sharing their worst date stories",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "😂"
+  },
+  {
+    "action": "{v} go out for dessert and order way too much",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍰"
+  },
+  {
+    "action": "{v} attempt a group dance to a love song and fail spectacularly",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎶"
+  },
+  {
+    "action": "{v} try a fancy candlelit dinner but end up ordering pizza",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍕"
+  },
+  {
+    "action": "{v} make handmade cards with way too much glitter",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "✨"
+  },
+  {
+    "action": "{v} go to a karaoke bar and only sing love songs",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎤"
+  },
+  {
+    "action": "{v} set up a DIY photoshoot with ridiculous poses",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📸"
+  },
+  {
+    "action": "{v} share a giant fondue pot and argue over toppings",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🫕"
+  },
+  {
+    "action": "{v} try speed-friending instead of speed-dating",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💬"
+  },
+  {
+    "action": "{v} have a dramatic reading of old text messages",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📱"
+  },
+  {
+    "action": "{v} go on a late-night walk talking about love and life",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌙"
+  },
+  {
+    "action": "{v} try to make a giant heart out of candy together",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍬"
+  },
+  {
+    "action": "{v} attempt to make chocolate-covered strawberries",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍓"
+  },
+  {
+    "action": "{v} have a pillow fight with heart-shaped pillows",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🛏️"
+  },
+  {
+    "action": "{v} play party games with suspiciously romantic dares",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎲"
+  },
+  {
+    "action": "{v} make a ridiculous number of heart-themed snacks",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍩"
+  },
+  {
+    "action": "{v} slow dance in the living room like it’s a movie scene",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💃"
+  },
+  {
+    "action": "{v} take silly couple selfies and pose dramatically",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤳"
+  },
+  {
+    "action": "{k} attempts to kill {v} but fails",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "😅"
+  },
+  {
+    "action": "gathers as much food as they can",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Gather as much food as you can",
+    "emoji": "🍔"
+  },
+  {
+    "action": "grabs a backpack and retreats",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Grab a backpack and retreat",
+    "emoji": "🎒"
+  },
+  {
+    "action": "gives themselves the bullet",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Take a pistol and suicide",
+    "emoji": "🔫"
+  },
+  {
+    "action": "runs away from the Cornucopia",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Run away from the Cornucopia",
+    "emoji": "🏃‍♀️"
+  },
+  {
+    "action": "{v} host a group love-letter reading session",
+    "theme": "valentines",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💌"
+  },
+  {
+    "action": "finds a bag full of explosives",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Search for a pair of Explosives",
+    "emoji": "🧨"
+  },
+  {
+    "action": "grabs a backpack, not realizing it is empty",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Grab a backpack",
+    "emoji": "🎒"
+  },
+  {
+    "action": "finds a canteen full of water",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Look for water",
+    "emoji": "💧"
+  },
+  {
+    "action": "clutches a first aid kit and runs away",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Get a first aid kit",
+    "emoji": "🩺"
+  },
+  {
+    "action": "commits suicide",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Ram a knife in your body",
+    "emoji": "🔪"
+  },
+  {
+    "action": "kills {v}",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Try to assault {v}",
+    "emoji": "🔪"
+  },
+  {
+    "action": "assaults {v} while they were drinking water at the river",
+    "theme": "valentines",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Kill {v} at the water",
+    "emoji": "💧"
+  },
+  {
+    "action": "{v} crawls out of a suspiciously romantic pile of rose petals",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🌹"
+  },
+  {
+    "action": "{v} returns after a dramatic kiss from true love",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "💋"
+  },
+  {
+    "action": "baths in the water and enjoys the silence",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Take a bath",
+    "emoji": "🛀"
+  },
+  {
+    "action": "hides landmines at a few locations",
+    "theme": "valentines",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Try to hide some landmines",
+    "emoji": "💣"
+  },
+  {
+    "action": "{v} respawns in a puff of glitter and sparkles",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "✨"
+  },
+  {
+    "action": "{v} reappears thanks to a very questionable love potion",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🧪"
+  },
+  {
+    "action": "{v} walks back in like nothing happened",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🚪"
+  },
+  {
+    "action": "{v} is revived by the power of friendship",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🤝"
+  },
+  {
+    "action": "{v} is brought back by a magical Valentine wish",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "💖"
+  },
+  {
+    "action": "{v} returns after being dramatically declared 'too cute to lose”",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🥰"
+  },
+  {
+    "action": "{v} rises from a pile of stuffed animals",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🧸"
+  },
+  {
+    "action": "{v} is revived by a romantic serenade sung by their partner missing every single note ",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🎤"
+  },
+  {
+    "action": "{v} is brought back by Cupid granting a second chance",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🏹"
+  },
+  {
+    "action": "{v} respawns inside a giant heart-shaped balloon",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🎈"
+  },
+  {
+    "action": "{v} respawns after a glittery card reads 'Be Mine… Again'",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "💌"
+  },
+  {
+    "action": "{v} reappears after their partner wrote them lovelingly 'I choo choo choose you'",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🚂"
+  },
+  {
+    "action": "{v} re-enters the game riding a wave of confetti",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🎊"
+  },
+  {
+    "action": "{v} does nothing",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🥱"
+  },
+  {
+    "action": "{v} enjoys the silence",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤫"
+  },
+  {
+    "action": "{v} returns in a flash of pink smoke",
+    "theme": "valentines",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "💨"
+  },
+  {
+    "action": "{v} watches a movie",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍿"
+  },
+  {
+    "action": "{v} watches the others being dumb",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤨"
+  },
+  {
+    "action": "{v} is the pure soul. An innocent villager.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "😇"
+  },
+  {
+    "action": "{v} was selected at random to be the Sheriff",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🚔"
+  },
+  {
+    "action": "{v} selected 🍎🍌🥑🍇. The result is ✅⚠❌✅",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔒"
+  },
+  {
+    "action": "{v} ate some wild berries. Luckily they were safe.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍇"
+  },
+  {
+    "action": "{v} waters some trees",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌳"
+  },
+  {
+    "action": "{v} returned back to camp.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔦"
+  },
+  {
+    "action": "~~{v}~~ ate the wrong kind of mushroom",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍄"
+  },
+  {
+    "action": "~~{v}~~ decided they want out of here and commited suicide",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⚰"
+  },
+  {
+    "action": "~~{v}~~ killed themselves by walking into a landmine",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💥"
+  },
+  {
+    "action": "~~{v}~~ repeated a word in __Word Chain__",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⛓"
+  },
+  {
+    "action": "~~{v}~~ rolled a skull",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "☠"
+  },
+  {
+    "action": "~~{v}~~'s boat was sunk",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🚢"
+  },
+  {
+    "action": "~~{v}~~ ate some expired medicine.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💊"
+  },
+  {
+    "action": "~~{v}~~ was killed due to some random piece of code.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💻"
+  },
+  {
+    "action": "~~{v}~~'s time ran out.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⏰"
+  },
+  {
+    "action": "~~{v}~~ poked a grizzly bear with a stick... it didn't turn out well.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🐻"
+  },
+  {
+    "action": "~~{v}~~ was put out with the trash.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🗑️"
+  },
+  {
+    "action": "~~{v}~~ disappeared never to be seen again.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "👋"
+  },
+  {
+    "action": "{v} grill at the fireplace and tell each other spooky stories",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📖"
+  },
+  {
+    "action": "{v} have a small party and get drunk",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍻"
+  },
+  {
+    "action": "~~{v}~~ spontaneously combusted.",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💥"
+  },
+  {
+    "action": "{v} went for a swim",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🏊"
+  },
+  {
+    "action": "{v} watch animes together",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📺"
+  },
+  {
+    "action": "{v} watch a movie together",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍿"
+  },
+  {
+    "action": "{v} dance YMCA together",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤠"
+  },
+  {
+    "action": "{v} sing songs together",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎶"
+  },
+  {
+    "action": "{v} have a nice romantic evening",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌹"
+  },
+  {
+    "action": "{v} watch the others being dumb",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤨"
+  },
+  {
+    "action": "{v} enjoy the silence",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤫"
+  },
+  {
+    "action": "{v} dance the macarena",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💃"
+  },
+  {
+    "action": "{v} start a game of __Dice Dare__",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎲"
+  },
+  {
+    "action": "{v} kiss in the moonlight",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "😘"
+  },
+  {
+    "action": "~~{v}~~ kill themselves by walking into a landmine",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💥"
+  },
+  {
+    "action": "~~{v}~~ selected 2 Tails in __Two-Up__. It was 2 heads.",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🙈"
+  },
+  {
+    "action": "{k} kills ~~{v}~~",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔪"
+  },
+  {
+    "action": "~~{v}~~ decide they want out of here and commit suicide",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⚰"
+  },
+  {
+    "action": "{k} and ~~{v}~~ watch a movie together when ~~{v}~~ suddenly gets shot by a stranger",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔫"
+  },
+  {
+    "action": "{k} picked 🖖, ~~{v}~~ picked ✂. 🖖 smashes ✂. {k} wins!",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🖖"
+  },
+  {
+    "action": "{k} track down ~~{v}~~ and kill them silently",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🐱‍👤"
+  },
+  {
+    "action": "~~{v}~~ died because Larry doesn't like to be nice.",
+    "theme": "default",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🐺"
+  },
+  {
+    "action": "~~{v}~~ and {k} played a game of Hangman. ~~{v}~~ lost.",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💀"
+  },
+  {
+    "action": "~~{v}~~ was killed by {k} in the Library with the wrench. Oh, this isn't __Whodunnit__.",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔧"
+  },
+  {
+    "action": "gathers as much food as they can",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Gather as much food as you can",
+    "emoji": "🍔"
+  },
+  {
+    "action": "~~{v}~~ died laughing at {k} for being dumb.",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "😂"
+  },
+  {
+    "action": "grabs a backpack and retreats",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Grab a backpack and retreat",
+    "emoji": "🎒"
+  },
+  {
+    "action": "{k} attempts to kill {v} but fails",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "😅"
+  },
+  {
+    "action": "commits suicide",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Ram a knife in your body",
+    "emoji": "🔪"
+  },
+  {
+    "action": "gives themselves the bullet",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Take a pistol and suicide",
+    "emoji": "🔫"
+  },
+  {
+    "action": "finds a bag full of explosives",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Search for a pair of Explosives",
+    "emoji": "🧨"
+  },
+  {
+    "action": "runs away from the Cornucopia",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Run away from the Cornucopia",
+    "emoji": "🏃‍♀️"
+  },
+  {
+    "action": "grabs a backpack, not realizing it is empty",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Grab a backpack",
+    "emoji": "🎒"
+  },
+  {
+    "action": "clutches a first aid kit and runs away",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Get a first aid kit",
+    "emoji": "🩺"
+  },
+  {
+    "action": "kills {v}",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Try to assault {v}",
+    "emoji": "🔪"
+  },
+  {
+    "action": "finds a canteen full of water",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Look for water",
+    "emoji": "💧"
+  },
+  {
+    "action": "assaults {v} while they were drinking water at the river",
+    "theme": "default",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Kill {v} at the water",
+    "emoji": "💧"
+  },
+  {
+    "action": "{v} comes back for more",
+    "theme": "default",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "😈"
+  },
+  {
+    "action": "hides landmines at a few locations",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Try to hide some landmines",
+    "emoji": "💣"
+  },
+  {
+    "action": "{v} gets back up again",
+    "theme": "default",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🙌"
+  },
+  {
+    "action": "Do you remember {v}? Well they're back",
+    "theme": "default",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🎉"
+  },
+  {
+    "action": "baths in the water and enjoys the silence",
+    "theme": "default",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Take a bath",
+    "emoji": "🛀"
+  },
+  {
+    "action": "{v} wraps gifts",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎁"
+  },
+  {
+    "action": "{v} sings carols",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎶"
+  },
+  {
+    "action": "{v} watches a christmas movie",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍿"
+  },
+  {
+    "action": "{v} bakes gingerbread cookies",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍪"
+  },
+  {
+    "action": "{v} builds a snowman",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⛄"
+  },
+  {
+    "action": "{v} decorates the tree",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎄"
+  },
+  {
+    "action": "{v} builds a snowman",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⛄"
+  },
+  {
+    "action": "{v} hangs stockings by the fireplace",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧦"
+  },
+  {
+    "action": "{v} goes ice skating",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⛸️"
+  },
+  {
+    "action": "{v} sips hot cocoa",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "☕"
+  },
+  {
+    "action": "{v} drinks eggnog",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🥛"
+  },
+  {
+    "action": "{v} enjoys Christmas lights",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "✨"
+  },
+  {
+    "action": "{v} writes Christmas cards",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "✍️"
+  },
+  {
+    "action": "{v} opens an advent calendar",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📆"
+  },
+  {
+    "action": "{v} makes a snow angel",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "👼"
+  },
+  {
+    "action": "{v} makes homemade ornaments",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎨"
+  },
+  {
+    "action": "{v} wraps presents with fancy ribbons",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎀"
+  },
+  {
+    "action": "{v} tries to catch snowflakes",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❄️"
+  },
+  {
+    "action": "{v} visits Santa",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎅"
+  },
+  {
+    "action": "{v} goes holiday shopping",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🛍️"
+  },
+  {
+    "action": "{v} wears a cozy Christmas sweater",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧶"
+  },
+  {
+    "action": "{v} builds a gingerbread house",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🏠"
+  },
+  {
+    "action": "{v} reads ‘A Christmas Carol’",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📖"
+  },
+  {
+    "action": "{v} roasts chestnuts",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌰"
+  },
+  {
+    "action": "{v} decorates the yard with lights",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "💡"
+  },
+  {
+    "action": "{v} listens to Mariah Careys All I want for Christmas is you",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎧"
+  },
+  {
+    "action": "{v} wraps last-minute gifts",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📦"
+  },
+  {
+    "action": "{v} goes on a sleigh ride",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🛷"
+  },
+  {
+    "action": "{v} helps Santa’s elves",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧝"
+  },
+  {
+    "action": "{v} lights a holiday candle",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🕯️"
+  },
+  {
+    "action": "{v} does a snowball fight with friends",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❄️ "
+  },
+  {
+    "action": "{v} eats candy canes",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍭"
+  },
+  {
+    "action": "{v} mails a letter to Santa",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📮"
+  },
+  {
+    "action": "{v} decorates cookies with frosting",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧁"
+  },
+  {
+    "action": "~~{v}~~ was impaled by a sharpened candy cane",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍭"
+  },
+  {
+    "action": "{v} enjoys a festive market",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🏙️"
+  },
+  {
+    "action": "~~{v}~~ was caught peeking at presents",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎁"
+  },
+  {
+    "action": "~~{v}~~ ate a poisoned cookie",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍪"
+  },
+  {
+    "action": "~~{v}~~ slipped on magical ice and vanished into a snow drift",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❄️"
+  },
+  {
+    "action": "{v} sets out milk and cookies",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🥛🍪"
+  },
+  {
+    "action": "~~{v}~~ was bonked by a rogue flying ornament",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎄"
+  },
+  {
+    "action": "~~{v}~~ opened a cursed advent calendar window",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🗓️"
+  },
+  {
+    "action": "~~{v}~~ wandered into the gingerbread labyrinth",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🏰"
+  },
+  {
+    "action": "~~{v}~~ angered the Nutcracker battalion",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🥜"
+  },
+  {
+    "action": "~~{v}~~ was swept away by a blizzard of wrapping paper",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📦"
+  },
+  {
+    "action": "~~{v}~~ got tangled in enchanted tinsel",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧵"
+  },
+  {
+    "action": "~~{v}~~ was struck by a giant snowball",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "☃️"
+  },
+  {
+    "action": "~~{v}~~ slipped into a puddle of spilled eggnog",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🥛"
+  },
+  {
+    "action": "~~{v}~~ was chased off by overly excited reindeer",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🦌"
+  },
+  {
+    "action": "~~{v}~~ wandered too close to Santa’s sleigh and got trampled by reindeer",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🦌"
+  },
+  {
+    "action": "{v} have a small party and get drunk",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍻"
+  },
+  {
+    "action": "{v} watch christmas cartoons together",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📺"
+  },
+  {
+    "action": "{v} enjoy the silence",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🤫"
+  },
+  {
+    "action": "~~{v}~~ was hypnotized by the glow of the fireplace",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔥"
+  },
+  {
+    "action": "~~{v}~~ was mistaken for Santa’s cookie thief and got whacked by an angry elf",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍪"
+  },
+  {
+    "action": "{v} watch a christmas movie together",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍿"
+  },
+  {
+    "action": "{v} build a giant snowman together",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "☃️"
+  },
+  {
+    "action": "{v} kiss under the mistletoe",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "😘"
+  },
+  {
+    "action": "{v} wrap presents together",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎁"
+  },
+  {
+    "action": "{v} have a cheerful snowball fight",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❄️"
+  },
+  {
+    "action": "{v} decorate the Christmas tree together",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎄"
+  },
+  {
+    "action": "{v} bake Christmas cookies and make a mess",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍪"
+  },
+  {
+    "action": "{v} sing carols together",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎶"
+  },
+  {
+    "action": "{v} sip hot cocoa and chat",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "☕"
+  },
+  {
+    "action": "{v} go ice skating as a couple",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "⛸️"
+  },
+  {
+    "action": "{v} share stories by the fireplace",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔥"
+  },
+  {
+    "action": "{v} sing Christmas songs together",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎵"
+  },
+  {
+    "action": "{v} exchange small secret Santa gifts",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎀"
+  },
+  {
+    "action": "{v} admire the neighborhood’s Christmas lights",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "✨"
+  },
+  {
+    "action": "~~{v}~~ opened a haunted present that consumed them all",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎁"
+  },
+  {
+    "action": "~~{v}~~ drank the poisoned egg nog",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🥚"
+  },
+  {
+    "action": "~~{v}~~ angered the ghost of Christmas Past",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "👻"
+  },
+  {
+    "action": "~~{v}~~ vanished after singing the forbidden carol",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎶"
+  },
+  {
+    "action": "~~{v}~~ were caught in Santa’s malfunctioning teleportation spell",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "✨"
+  },
+  {
+    "action": "~~{v}~~ got lost inside the enchanted snow globe",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔮"
+  },
+  {
+    "action": "~~{v}~~ were whisked away by rogue reindeer on a wild stampede",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🦌"
+  },
+  {
+    "action": "~~{v}~~ disappeared when the holiday portal snapped shut",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🌀"
+  },
+  {
+    "action": "~~{v}~~ were swept away by a magical blizzard gone wrong",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❄️"
+  },
+  {
+    "action": "~~{v}~~ triggered an ancient Christmas curse",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📜"
+  },
+  {
+    "action": "~~{v}~~ were pulled into the void of the naughty list",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📕"
+  },
+  {
+    "action": "~~{v}~~ vanished during a catastrophic sleigh test flight",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🛷"
+  },
+  {
+    "action": "~~{v}~~ were attacked by mischievous elves",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧝"
+  },
+  {
+    "action": "~~{v}~~ fell into the bottomless stocking of doom",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧦"
+  },
+  {
+    "action": "{k} and ~~{v}~~ got in to a snowball fight. {k} won.",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❄️"
+  },
+  {
+    "action": "~~{v}~~ tasted the forbidden holiday punch",
+    "theme": "christmas",
+    "num_victims": 2,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍹"
+  },
+  {
+    "action": "{k} impales ~~{v}~~ with a sharpened candy cane",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍭"
+  },
+  {
+    "action": "{k} pushes ~~{v}~~ off the icy rooftop",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🏠"
+  },
+  {
+    "action": "{k} throws a deadly snowball at ~~{v}~~",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "❄️"
+  },
+  {
+    "action": "{k} knocks over a Christmas tree onto ~~{v}~~",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎄"
+  },
+  {
+    "action": "{k} trips ~~{v}~~ into a frozen lake",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧊"
+  },
+  {
+    "action": "{k} whacks ~~{v}~~ with Santas heavy sack",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎁"
+  },
+  {
+    "action": "{k} startles ~~{v}~~ into falling down a chimney",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🎅"
+  },
+  {
+    "action": "{k} sabotages ~~{v}~~’s sled sending them flying",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🛷"
+  },
+  {
+    "action": "{k} unleashes a furious Rudolph the rednose reindeer on ~~{v}~~",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🦌"
+  },
+  {
+    "action": "{k} reports ~~{v}~~ to the Naughty List… and the list takes care of the rest",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "📕"
+  },
+  {
+    "action": "{k} tricks Santa’s elves into ambushing ~~{v}~~",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🧝"
+  },
+  {
+    "action": "{k} orders a giant gingerbread man to crumble ~~{v}~~",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🍪"
+  },
+  {
+    "action": "gathers as many snowballs as they can",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Gather as many snowballs as you can",
+    "emoji": "❄️"
+  },
+  {
+    "action": "{k} attempts to kill {v} but fails",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": false,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "😅"
+  },
+  {
+    "action": "{k} flings a spiked jingle bell at ~~{v}~~",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": null,
+    "emoji": "🔔"
+  },
+  {
+    "action": "finds where mum & dad hides the presents",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Search for hidden presents",
+    "emoji": "🎁"
+  },
+  {
+    "action": "grabs santa's sack and presents and runs away",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Grab santa's sack of presents and runs away",
+    "emoji": "🎒"
+  },
+  {
+    "action": "finds a glass full of milk",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Look for milk",
+    "emoji": "🥛"
+  },
+  {
+    "action": "grabs santa's sack of presents, not realizing it is empty",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Grab santa's sack of presents",
+    "emoji": "🎒"
+  },
+  {
+    "action": "{v} comes back for more",
+    "theme": "christmas",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "😈"
+  },
+  {
+    "action": "stabs ~~{v}~~ with a sharpened candy cane",
+    "theme": "christmas",
+    "num_victims": 1,
+    "killed": true,
+    "resurrection": false,
+    "user_action": "Kill {v} with a candy cane",
+    "emoji": "🍭"
+  },
+  {
+    "action": "Do you remember {v}? Well they're back",
+    "theme": "christmas",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🎉"
+  },
+  {
+    "action": "{v} gets back up again",
+    "theme": "christmas",
+    "killed": false,
+    "resurrection": true,
+    "user_action": null,
+    "emoji": "🙌"
+  },
+  {
+    "action": "finds a plate of cookies",
+    "theme": "christmas",
+    "num_victims": 0,
+    "killed": false,
+    "resurrection": false,
+    "user_action": "Look for cookies",
+    "emoji": "🍪"
+  }
+]

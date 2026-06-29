@@ -1,0 +1,58 @@
+{
+  "ask": {
+    "description": "Can you ask nicely?",
+    "reward": 50
+  },
+  "click-me": {
+    "description": "Just keep clicking",
+    "reward": 50
+  },
+  "help-coins": {
+    "description": "What is that option?",
+    "reward": 50
+  },
+  "solo-ww": {
+    "description": "Be the only one left from the plane.",
+    "reward": 50
+  },
+  "idol": {
+    "description": "I'm glad I left that cave when I did",
+    "reward": 50
+  },
+  "codebreaker-one": {
+    "description": "How on earth did you get it first try?",
+    "reward": 50
+  },
+  "perfect-dice": {
+    "description": "No skulls for you.",
+    "reward": 50
+  },
+  "larry-letters": {
+    "description": "Everyone hates LRY",
+    "reward": 50
+  },
+  "fished-up": {
+    "description": "Caught something extra",
+    "reward": 50
+  },
+  "love-thy-partner": {
+    "description": "Love thy partner",
+    "reward": 50
+  },
+  "amaizing": {
+    "description": "That's amaizing!",
+    "reward": 50
+  },
+  "farm-events": {
+    "description": "Fields of Glory",
+    "reward": 500
+  },
+  "year-events": {
+    "description": "That was an eventful year",
+    "reward": 1000
+  },
+  "69-dudes": {
+    "description": "Most triumphant. Be excellent to each other!",
+    "reward": 100
+  }
+}

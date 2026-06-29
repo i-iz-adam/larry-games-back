@@ -1,0 +1,14 @@
+- First to reach 500 points
+- First round - shuffle players
+- Dealer starts at 0, increase each round
+- shuffle cards
+- Deal all cards to players (some may have more cards)
+- Bid how many tricks you will win
+- bid 0, 100 points if correct, -100 if wrong
+- 10 points per trick
+- overtrick earn a "bag". 1 point per bag but 10 bags, -100 points
+- short tricks, -10 points per bid short
+- first player = dealer + 1
+- cannot play spades until unlocked
+- must follow suit, if unable, then can play different
+- trick won by highest card or spade
